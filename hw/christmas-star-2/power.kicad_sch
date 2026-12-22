@@ -2,7 +2,7 @@
 	(version 20231120)
 	(generator "eeschema")
 	(generator_version "8.0")
-	(uuid "44f53f00-603f-45b4-880d-5d01e17cf101")
+	(uuid "fbbe2002-4f1a-4c37-8964-337f279a646f")
 	(paper "A3")
 	(title_block
 		(title "Power")
@@ -818,131 +818,6 @@
 				)
 			)
 		)
-		(symbol "power:VBUS"
-			(power)
-			(pin_numbers hide)
-			(pin_names
-				(offset 0)
-				hide
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "VBUS"
-				(at 0 3.556 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"VBUS\""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "VBUS_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27)
-						(xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0)
-						(xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54)
-						(xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "VBUS_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
 		(symbol "Device:R_Small"
 			(pin_numbers hide)
 			(pin_names
@@ -1546,6 +1421,287 @@
 				)
 			)
 		)
+		(symbol "Device:D_Schottky"
+			(pin_numbers hide)
+			(pin_names
+				(offset 1.016)
+				hide
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy 1.27 0)
+						(xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27)
+						(xy 1.27 -1.27)
+						(xy -1.27 0)
+						(xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 0.635)
+						(xy -1.905 1.27)
+						(xy -1.27 1.27)
+						(xy -1.27 -1.27)
+						(xy -0.635 -1.27)
+						(xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "power:VBUS"
+			(power)
+			(pin_numbers hide)
+			(pin_names
+				(offset 0)
+				hide
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "VBUS"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VBUS\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VBUS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VBUS_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "Connector:Conn_01x02_Pin"
 			(pin_names
 				(offset 1.016)
@@ -1706,6 +1862,88 @@
 								(size 1.27 1.27)
 							)
 						)
+					)
+				)
+			)
+		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
@@ -3548,7 +3786,7 @@
 			)
 		)
 	)
-	(text "USB-C INPUT\n5 V, up to 3 A from a USB-C charger (5.1k on CC1/CC2 = sink).\nD+/D- go to the ESP32-C6 USB serial/JTAG (console, flashing).\nVertical socket (6.5 mm high): the star has no free edge for a side-entry one."
+	(text "USB-C (DEVELOPMENT)\nConsole and flashing over the ESP32-C6 USB serial/JTAG; can also power\nthe star (5.1k on CC1/CC2 = sink). D601 stops the mains supply feeding the PC.\nVertical socket (6.5 mm high): the star has no free edge for a side-entry one."
 		(exclude_from_sim no)
 		(at 25.00 30.00 0)
 		(effects
@@ -3557,7 +3795,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "a7faa87f-07df-446f-8c25-1223a094722a")
+		(uuid "a7db0f70-0fdf-458a-a21e-327a90619ae6")
 	)
 	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
@@ -3567,7 +3805,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "208574fd-677b-4a2a-a010-8708596b667a")
+		(uuid "b4cf467a-72ad-46d0-9675-a9daab7ccca5")
 		(property "Reference" "J601"
 			(at 44.45 74.01 0)
 			(effects
@@ -3621,55 +3859,55 @@
 			)
 		)
 		(pin "A1"
-			(uuid "37162fde-b145-43b1-8d6d-eef2c464a60b")
+			(uuid "0a218be4-a02a-4bef-bd1d-3f0ed3ee31f1")
 		)
 		(pin "A12"
-			(uuid "70f89988-10b3-4a37-93bb-48225adf4e77")
+			(uuid "d0ae956d-6816-4754-9325-97501385db83")
 		)
 		(pin "A4"
-			(uuid "d181fd24-7f31-4ca9-b06b-f06d5eb877d7")
+			(uuid "3f886a9a-5595-4a35-b99d-baf7e0baefb1")
 		)
 		(pin "A5"
-			(uuid "a2c90d3d-98ad-4778-adea-8fead37f5542")
+			(uuid "7c6cfb07-67e0-4369-bc4e-5eeea5de6100")
 		)
 		(pin "A6"
-			(uuid "7b1144b2-fb39-4243-a5ad-5ffd487d97f6")
+			(uuid "c882535e-6c00-4efa-b695-7b333a239f61")
 		)
 		(pin "A7"
-			(uuid "d3a7694f-12c5-4b3c-97bf-b1baa329755f")
+			(uuid "48dc6780-d6cb-403b-8db6-d1c13d6a4e6d")
 		)
 		(pin "A8"
-			(uuid "89e9d1e1-84dd-4d10-bfa7-eaeed8332b48")
+			(uuid "039c6c83-fb9a-4f56-bcb4-5f81ebee87a1")
 		)
 		(pin "A9"
-			(uuid "e4981ecc-241f-487e-9135-e9d2e6942431")
+			(uuid "1c59c4cb-ece6-4f99-9fdd-ed4b1c044acb")
 		)
 		(pin "B1"
-			(uuid "58ca60d7-7ff1-49e4-b43a-11f5de69cf5f")
+			(uuid "3b91eda2-c499-4f86-9cb8-c8dd40876412")
 		)
 		(pin "B12"
-			(uuid "0f7a2cae-62c9-40de-a5c0-c8259d367ecc")
+			(uuid "c5ce70da-84bd-448d-84c2-9e4a065b08d4")
 		)
 		(pin "B4"
-			(uuid "8f62a117-83f7-4f69-ac75-e3116340a377")
+			(uuid "f7dd1a51-7c0b-4df7-932b-05390ba27402")
 		)
 		(pin "B5"
-			(uuid "843f4dbe-8ed9-4489-a4af-8d110d7197ac")
+			(uuid "3aabb0e4-7077-410e-bf73-ed1f41fab0f3")
 		)
 		(pin "B6"
-			(uuid "25a70e7d-16c7-4239-bb86-33bac9024a95")
+			(uuid "cabcae3e-5cfe-497c-be58-17bb1dfa871b")
 		)
 		(pin "B7"
-			(uuid "4ee07993-1d8a-4925-b336-5d980fb522bf")
+			(uuid "54972fd6-c0e9-4161-b6d2-52bc9bfc1c82")
 		)
 		(pin "B8"
-			(uuid "3ae243c4-b2de-49af-bc26-c1d859976099")
+			(uuid "f65f2c95-6e54-463d-8dd7-19c79b8511d5")
 		)
 		(pin "B9"
-			(uuid "4ce0a0ff-23f0-4e75-b8a3-13cdb469a6e0")
+			(uuid "1be147d9-145b-47e0-bff9-1e191c5cc006")
 		)
 		(pin "S1"
-			(uuid "abfb4bfb-0e9d-4422-845a-1548d68fa8ba")
+			(uuid "ca11282f-93e8-4f29-91e2-616662fef73f")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -3688,7 +3926,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "7311ddf1-bfb8-4cca-8b8c-0074acc7cd05")
+		(uuid "379601d9-5d36-469f-9b21-e77f22ef078f")
 		(property "Reference" "#PWR601"
 			(at 44.45 118.11 0)
 			(effects
@@ -3734,7 +3972,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "10658814-24aa-48bb-896d-17a7ae1039a7")
+			(uuid "eec34ec8-c5ef-46e9-aca7-4285d243bfb6")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -3753,7 +3991,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "56241b69-e6e9-4ee9-a0e7-e4793539b958")
+		(uuid "8e1bb9c2-ca23-4a56-b9bd-c8b822c8dfc3")
 		(property "Reference" "#PWR602"
 			(at 36.83 118.11 0)
 			(effects
@@ -3799,7 +4037,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "16369788-89fc-49b0-ae4e-76f315708a3e")
+			(uuid "1e9745b0-74e8-41a4-95a1-2a5526129c9a")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -3810,70 +4048,15 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 59.69 80.01 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "472bb6be-1d4e-4836-a852-212399785484")
-		(property "Reference" "#PWR603"
-			(at 59.69 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				hide
+	(label "VBUS_USB"
+		(at 59.69 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(property "Value" "VBUS"
-			(at 62.99 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 59.69 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				hide
-			)
-		)
-		(property "Description" ""
-			(at 59.69 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				hide
-			)
-		)
-		(pin "1"
-			(uuid "7d68a1e8-9a17-43ec-92e6-5bde71242bf2")
-		)
-		(instances
-			(project "christmas-star-2"
-				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR603")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "cb03a92e-1dcc-40fd-b611-9588a72557cb")
 	)
 	(label "CC1"
 		(at 59.69 85.09 0)
@@ -3883,7 +4066,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a4180af0-1cd6-4c84-a443-39722e9c8889")
+		(uuid "1631341e-5671-4cfe-b810-6f6be843a0f0")
 	)
 	(label "CC2"
 		(at 59.69 87.63 0)
@@ -3893,7 +4076,7 @@
 			)
 			(justify left)
 		)
-		(uuid "2478d51b-8b03-4918-a1f6-6448ef6b112a")
+		(uuid "33508a3e-f988-4e29-880d-d4862201a526")
 	)
 	(global_label "USB_DP"
 		(shape bidirectional)
@@ -3904,7 +4087,7 @@
 			)
 			(justify left)
 		)
-		(uuid "84961f98-2abf-453d-b1be-0e3de9485b64")
+		(uuid "5a469d90-9054-4742-8f71-c6f51ed30285")
 	)
 	(global_label "USB_DP"
 		(shape bidirectional)
@@ -3915,7 +4098,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5dff5119-7edc-49ec-bfc8-bed3aba07a7d")
+		(uuid "9d2f5207-e970-44c9-a228-794f0567841a")
 	)
 	(global_label "USB_DN"
 		(shape bidirectional)
@@ -3926,7 +4109,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c7eb3202-13e0-47b5-98e7-69322216e7ea")
+		(uuid "1142f36a-a935-457e-a088-c41185192a33")
 	)
 	(global_label "USB_DN"
 		(shape bidirectional)
@@ -3937,15 +4120,15 @@
 			)
 			(justify left)
 		)
-		(uuid "23a6d1c4-5222-4242-a1ac-278a770e401b")
+		(uuid "46feca37-7691-4073-9e04-7e28446bc8ea")
 	)
 	(no_connect
 		(at 59.69 107.95)
-		(uuid "ec9a0848-1b95-4608-9bed-c9cc3c1e2d56")
+		(uuid "90dd9f6d-69c5-4340-abfa-ba5f23acfe59")
 	)
 	(no_connect
 		(at 59.69 110.49)
-		(uuid "2ac3f83b-0840-452c-8b7e-4c355c63e137")
+		(uuid "2f56503d-7658-4fba-98e7-33a723baae69")
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -3955,7 +4138,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "46cbee52-9e59-43ef-bf98-bf44c5d17a11")
+		(uuid "e65428b0-c907-4e17-9ff1-df9cb3d984e1")
 		(property "Reference" "R601"
 			(at 92.17 79.21 0)
 			(effects
@@ -4011,10 +4194,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "01e68f30-7b6e-4f8d-b16d-320e15297a0e")
+			(uuid "1dd7f40c-d366-44d5-82b2-0ffce203ef6e")
 		)
 		(pin "2"
-			(uuid "92e3e61a-5722-444d-b006-d0acac7c34e4")
+			(uuid "bd3cb8f7-43bd-4a63-8ddb-afeec11a66a5")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -4033,7 +4216,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c208f8c9-432d-486e-beab-58ced561471e")
+		(uuid "a66f5a57-8539-4355-af33-e8189052ccad")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4043,8 +4226,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "674f5a9b-66f9-4af5-bccc-7f6bd4415fa8")
-		(property "Reference" "#PWR604"
+		(uuid "6f4a31ad-5b33-48d7-ade7-8f6cbbfc2da3")
+		(property "Reference" "#PWR603"
 			(at 90.17 82.55 0)
 			(effects
 				(font
@@ -4089,12 +4272,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "80d0e8f4-cf09-44a1-863e-1a7e63810da5")
+			(uuid "71e546fe-ad8e-44b2-a6f0-a47b93bffd44")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR604")
+					(reference "#PWR603")
 					(unit 1)
 				)
 			)
@@ -4108,7 +4291,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "211c71ce-4bfa-4df2-889b-345d84b06560")
+		(uuid "a3b3b636-d341-4d3a-9556-786f6b3c78a2")
 		(property "Reference" "R602"
 			(at 113.76 79.21 0)
 			(effects
@@ -4164,10 +4347,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "567fdea1-be46-4678-8e7f-fdd09cbcaa7f")
+			(uuid "44823ac7-88a6-4798-a10b-5bf6ea4def99")
 		)
 		(pin "2"
-			(uuid "944f51fb-1282-4c1b-96b9-bf78b94f594d")
+			(uuid "f8d1bb5e-78e3-44eb-8eae-6519b2be81e2")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -4186,7 +4369,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5bd4267c-be76-4349-a38b-324e5c88313a")
+		(uuid "6d67f245-8497-4653-bab9-2734ebda4a25")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4196,8 +4379,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "c0c7acee-8224-4cd6-aee3-3d8a5665b0b9")
-		(property "Reference" "#PWR605"
+		(uuid "1784bce6-c139-4dfc-94dd-d41aa61862c3")
+		(property "Reference" "#PWR604"
 			(at 111.76 82.55 0)
 			(effects
 				(font
@@ -4242,12 +4425,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "ef31d224-2ec2-4abb-a72f-3713742e69f1")
+			(uuid "f1d9efc5-ed8b-45e9-8d79-05443c228d61")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR605")
+					(reference "#PWR604")
 					(unit 1)
 				)
 			)
@@ -4261,7 +4444,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a164005a-3952-468a-8477-e45fc274f00f")
+		(uuid "c869a454-f404-4991-b4d7-c661052d0e9b")
 		(property "Reference" "U602"
 			(at 100.33 113.38 0)
 			(effects
@@ -4315,22 +4498,22 @@
 			)
 		)
 		(pin "1"
-			(uuid "5242295d-7cc1-4f20-a26c-2fc09ceec1b0")
+			(uuid "11d7ca04-6b1a-4e8d-a99a-5f0f92bc71a9")
 		)
 		(pin "2"
-			(uuid "c1c185a4-f41c-4eaf-94dd-cc7d03bdd64d")
+			(uuid "d6cf5236-4afc-45bb-b8e1-092ab16b39bd")
 		)
 		(pin "3"
-			(uuid "34b8e85a-7472-4c18-bc9c-ceb53cbc1e19")
+			(uuid "9c31bfd0-0356-42d6-9d8f-742426bd67ea")
 		)
 		(pin "4"
-			(uuid "9b8f1c61-8855-4908-afbd-cf4516aa353f")
+			(uuid "039ed44a-80c5-48c3-b8ba-063a70857229")
 		)
 		(pin "5"
-			(uuid "3a2d3fe0-5cec-49e0-9d26-41da40258807")
+			(uuid "eb2dc0ff-d793-44c4-a23b-2344184faf29")
 		)
 		(pin "6"
-			(uuid "4dae5c58-9de0-4cfc-8a50-ffe1045ef999")
+			(uuid "c11f7c33-e113-4bd4-99ae-11de27aadbaa")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -4350,7 +4533,7 @@
 			)
 			(justify right)
 		)
-		(uuid "fbddc044-1240-457b-b0f3-58bc8250ce8d")
+		(uuid "7285ca28-e077-4941-b99b-fd3c5262fcd6")
 	)
 	(global_label "USB_DP"
 		(shape bidirectional)
@@ -4361,7 +4544,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8015b0c2-3930-470a-8b01-63d812747bdb")
+		(uuid "448255be-6b33-4104-9ea1-5c9107e50de1")
 	)
 	(global_label "USB_DN"
 		(shape bidirectional)
@@ -4372,7 +4555,7 @@
 			)
 			(justify right)
 		)
-		(uuid "beed667b-b275-4a13-b1d4-db377b6dc4fe")
+		(uuid "8a66e105-bf54-44c3-a876-d2f2bf367ca9")
 	)
 	(global_label "USB_DN"
 		(shape bidirectional)
@@ -4383,72 +4566,39 @@
 			)
 			(justify left)
 		)
-		(uuid "d3000b3f-722a-4783-ba34-534adcdb82fa")
+		(uuid "9e777cc9-51e0-4b48-aa45-1c970a36f7fe")
 	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 100.33 119.38 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "5563447b-50eb-43c6-ae7e-f13478f57927")
-		(property "Reference" "#PWR606"
-			(at 100.33 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				hide
+	(wire
+		(pts
+			(xy 100.33 119.38)
+			(xy 92.71 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "930c57ef-7f26-4c4d-b62e-75f57fb0b8df")
+	)
+	(wire
+		(pts
+			(xy 92.71 119.38)
+			(xy 92.71 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f23b06c3-99a4-47de-bff6-f709bac63c10")
+	)
+	(label "VBUS_USB"
+		(at 92.71 116.84 90)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(property "Value" "VBUS"
-			(at 100.33 116.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 100.33 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 100.33 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				hide
-			)
-		)
-		(property "Description" ""
-			(at 100.33 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				hide
-			)
-		)
-		(pin "1"
-			(uuid "8495780e-f47a-4f7a-8724-b6bada99b13a")
-		)
-		(instances
-			(project "christmas-star-2"
-				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR606")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "101388b7-b6ff-4f50-bdfe-6a12fcb51000")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4458,8 +4608,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "3e800774-74cc-46d0-af8e-36e03c36dff7")
-		(property "Reference" "#PWR607"
+		(uuid "4849e1a3-647a-49e1-8dd4-0072c324ca11")
+		(property "Reference" "#PWR605"
 			(at 100.33 132.08 0)
 			(effects
 				(font
@@ -4504,57 +4654,44 @@
 			)
 		)
 		(pin "1"
-			(uuid "c7e57a8a-534b-4df4-a3a6-a6dcf1afa390")
+			(uuid "de052f09-51b7-4415-886a-c52d1015e318")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR607")
+					(reference "#PWR605")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(text "Alternative 5 V input for wiring, hand-soldered (DNP)\n(do not use together with USB-C)"
-		(exclude_from_sim no)
-		(at 25.00 150.00 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left top)
-		)
-		(uuid "b9004382-bedd-48ac-ad2a-6251da274195")
-	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 39.37 165.10 0)
+		(lib_id "Device:D_Schottky")
+		(at 124.46 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
-		(uuid "7f7ec529-5dd1-4fa5-b31b-0f2cce75e5dd")
-		(property "Reference" "J602"
-			(at 41.37 164.30 0)
+		(dnp no)
+		(uuid "64baaaa4-6a3c-4453-9900-1fae753367f5")
+		(property "Reference" "D601"
+			(at 124.46 94.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "5V IN"
-			(at 41.37 165.90 0)
+		(property "Value" "SS34"
+			(at 124.46 107.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 39.37 165.10 0)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 124.46 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4563,7 +4700,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 165.10 0)
+			(at 124.46 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4572,7 +4709,16 @@
 			)
 		)
 		(property "Description" ""
-			(at 39.37 165.10 0)
+			(at 124.46 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "JLCPCB Part #" "C8678"
+			(at 124.46 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4581,10 +4727,163 @@
 			)
 		)
 		(pin "1"
-			(uuid "bdd36de8-246c-40aa-8b5b-7e3fe1f010dd")
+			(uuid "657f44f2-8a17-435e-852c-1f97dc53d2bf")
 		)
 		(pin "2"
-			(uuid "6f9060e5-cec1-4233-bf26-b54feb11b0d1")
+			(uuid "fd2d18f3-ff1c-4a7d-b39a-73bb3015e778")
+		)
+		(instances
+			(project "christmas-star-2"
+				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
+					(reference "D601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VBUS_USB"
+		(at 128.27 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "365b5c79-3b26-4233-b5a4-2cc96149d2c2")
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 120.65 100.33 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "f5edaf92-12e0-4ad2-8991-e391db7f0c5b")
+		(property "Reference" "#PWR606"
+			(at 120.65 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "Value" "VBUS"
+			(at 117.35 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "Description" ""
+			(at 120.65 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(pin "1"
+			(uuid "cfc06de8-1514-4fd8-9bd5-b6e704a3594a")
+		)
+		(instances
+			(project "christmas-star-2"
+				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
+					(reference "#PWR606")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "MAINS SUPPLY (5 V, normal use)\nWires soldered into J602; the star hangs from them, so each wire\nfirst goes through its strain-relief holes (0.5 mm2 wire). H601: hole for a hanging string."
+		(exclude_from_sim no)
+		(at 25.00 150.00 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "b77f2b04-5a75-4ad4-af2d-9e1a9df62abe")
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 39.37 171.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "afa7546d-07f3-44fb-9fc2-135f1dbfd9ae")
+		(property "Reference" "J602"
+			(at 39.37 165.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5V IN"
+			(at 39.37 180.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x02_P4.8mm_D0.9mm_OD2.3mm_Relief2x"
+			(at 39.37 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "Description" ""
+			(at 39.37 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(pin "1"
+			(uuid "95052f05-1286-43d7-937c-a2db5c2b4a84")
+		)
+		(pin "2"
+			(uuid "fa5619bb-ea1f-4162-8eea-2144e0a68a4a")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -4595,17 +4894,39 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 44.45 171.45)
+			(xy 49.53 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6545bf20-c921-4fef-a9f1-1bce41c89049")
+	)
+	(wire
+		(pts
+			(xy 49.53 171.45)
+			(xy 49.53 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60bc8e9f-3a60-4746-af78-2763f2d56c41")
+	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 44.45 165.10 270)
+		(at 49.53 166.37 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "c445839a-460e-4bd9-8747-5bdc286af77d")
-		(property "Reference" "#PWR608"
-			(at 44.45 165.10 0)
+		(uuid "5bf6a730-1c74-4a90-a19c-36da24aa9d31")
+		(property "Reference" "#PWR607"
+			(at 49.53 166.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4614,7 +4935,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 47.75 165.10 0)
+			(at 49.53 163.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4622,7 +4943,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 44.45 165.10 0)
+			(at 49.53 166.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4631,7 +4952,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 165.10 0)
+			(at 49.53 166.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4640,7 +4961,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 44.45 165.10 0)
+			(at 49.53 166.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4649,7 +4970,94 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a1addf0-64c8-4de0-8a68-6796cabeb5e2")
+			(uuid "f0bbfd21-5241-400e-b277-3fccafd02e1e")
+		)
+		(instances
+			(project "christmas-star-2"
+				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
+					(reference "#PWR607")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 44.45 173.99)
+			(xy 49.53 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e971c844-1f8b-4543-8a76-21b8229cb7ab")
+	)
+	(wire
+		(pts
+			(xy 49.53 173.99)
+			(xy 49.53 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d218294c-588e-4762-ae7f-01b7fd91cdc1")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 49.53 179.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "bdf2e13d-e38d-478b-8f0d-30a6d5ae0764")
+		(property "Reference" "#PWR608"
+			(at 49.53 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "Value" "GND"
+			(at 49.53 182.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "Description" ""
+			(at 49.53 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(pin "1"
+			(uuid "baeb9ec5-c243-4bc8-b6a4-aad3c2023cef")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -4661,33 +5069,34 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 44.45 167.64 90)
+		(lib_id "Mechanical:MountingHole")
+		(at 90.17 171.45 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board no)
+		(on_board yes)
 		(dnp no)
-		(uuid "6c9e8cee-d544-4d9a-859c-17ffe643018d")
-		(property "Reference" "#PWR609"
-			(at 44.45 167.64 0)
+		(uuid "105951d6-e4f2-4025-9852-68466787fe08")
+		(property "Reference" "H601"
+			(at 93.17 170.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				hide
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 47.75 167.64 0)
+		(property "Value" "Hanging hole"
+			(at 93.17 172.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 44.45 167.64 0)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 90.17 171.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4696,7 +5105,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 167.64 0)
+			(at 90.17 171.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4705,7 +5114,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 44.45 167.64 0)
+			(at 90.17 171.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4713,19 +5122,16 @@
 				hide
 			)
 		)
-		(pin "1"
-			(uuid "cb8d3bfc-c9b4-4c39-afcd-05c35c57471e")
-		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR609")
+					(reference "H601")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(text "PROTECTION\nPolyfuse, then a P-MOSFET instead of v1's SS38 diode:\n~0.05 ohm instead of ~0.4 V drop, so the 3.3 V rail no longer sags\nwith the LED current. Reverse polarity on J602: the FET stays off."
+	(text "PROTECTION\nPolyfuse, then a P-MOSFET instead of v1's SS38 diode:\n~0.05 ohm instead of ~0.4 V drop, so the 3.3 V rail no longer sags\nwith the LED current. Reverse polarity on J602: the FET stays off.\n3 A polyfuse after both inputs."
 		(exclude_from_sim no)
 		(at 140.00 30.00 0)
 		(effects
@@ -4734,7 +5140,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "df93ad6e-06d4-486f-9b15-db81ab237bdd")
+		(uuid "63ba2ce7-6506-40ca-a700-2b100d00eec3")
 	)
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
@@ -4744,7 +5150,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5f6cb2bc-7b88-48c5-ae44-d7364d3a6171")
+		(uuid "323de6a1-144b-41c4-81c8-c12f30251912")
 		(property "Reference" "F601"
 			(at 151.86 84.29 0)
 			(effects
@@ -4800,10 +5206,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d9abbd08-4c1a-4d47-bf44-2bb955a083d7")
+			(uuid "db7ad38f-a94e-4225-8391-06ffb99f77f8")
 		)
 		(pin "2"
-			(uuid "64fce923-3b01-4dc7-97ad-ee11f45792a4")
+			(uuid "dcaec55b-53b7-4585-a8ca-175a9d18d4d9")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -4822,8 +5228,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "e6299a83-416e-429d-83c8-ca583a12849f")
-		(property "Reference" "#PWR610"
+		(uuid "19986a86-25e9-434f-9568-c11addb49fff")
+		(property "Reference" "#PWR609"
 			(at 149.86 82.55 0)
 			(effects
 				(font
@@ -4868,12 +5274,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7c17a854-273c-43d1-ae5f-f340fc86a2fe")
+			(uuid "b6596d3b-a88a-4bc1-bd63-5b196dab0226")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR610")
+					(reference "#PWR609")
 					(unit 1)
 				)
 			)
@@ -4887,7 +5293,7 @@
 			)
 			(justify right)
 		)
-		(uuid "462d0c32-79a4-4774-bcf0-ae9b39119de0")
+		(uuid "5e2e012c-dfb1-4a1c-b5ae-c2dc45715be1")
 	)
 	(symbol
 		(lib_id "Transistor_FET:AO3401A")
@@ -4897,7 +5303,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "413be462-8eae-4455-90f8-1af04a778542")
+		(uuid "988cfdc5-26f6-42f6-86bb-26f3fa4d76f9")
 		(property "Reference" "Q601"
 			(at 177.80 74.01 0)
 			(effects
@@ -4951,13 +5357,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "a5c84438-7e25-4e06-a2cf-16731a8f792a")
+			(uuid "e0b620ef-eab4-47ee-a6be-e75509f2f982")
 		)
 		(pin "2"
-			(uuid "b1c23e6d-d561-4abd-ad82-f6eaf187ae21")
+			(uuid "47c81996-4d30-48d9-8c20-1000a5ce8ef7")
 		)
 		(pin "3"
-			(uuid "e78acdef-c5ee-4385-8db4-e4d0a42fd337")
+			(uuid "cc211fdb-aea9-462e-999c-60cc3559d93a")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -4976,7 +5382,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a75cbddd-6e34-4bee-bdce-01289101dac8")
+		(uuid "535a7fa4-9cac-474a-8c4f-c654f5630795")
 	)
 	(symbol
 		(lib_id "power:+5V")
@@ -4986,8 +5392,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "290c5703-acc8-4790-8759-5c8ec696842c")
-		(property "Reference" "#PWR611"
+		(uuid "9b01f7dc-8f1c-41f5-8f92-3bdfd7ecf093")
+		(property "Reference" "#PWR610"
 			(at 180.34 90.17 0)
 			(effects
 				(font
@@ -5032,12 +5438,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b0659357-6a79-4e00-84de-8519291f2971")
+			(uuid "fb9dcfe8-b204-4e30-8dc2-f6a2cc9a0bc3")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR611")
+					(reference "#PWR610")
 					(unit 1)
 				)
 			)
@@ -5051,7 +5457,7 @@
 			)
 			(justify right)
 		)
-		(uuid "af54e78d-5607-486c-bed4-290a16b19517")
+		(uuid "4f8fbcef-ce33-415e-b601-1c26f449b81e")
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -5061,7 +5467,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "d2196f10-c90f-4476-828c-b6d7f8d2fcd6")
+		(uuid "29575564-1f58-4f9a-a29a-9610be743152")
 		(property "Reference" "R603"
 			(at 167.10 109.69 0)
 			(effects
@@ -5117,10 +5523,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6b8432b8-c1ed-48e2-956c-67873f648ae6")
+			(uuid "167d836f-6048-4e21-8840-56695b03b2c0")
 		)
 		(pin "2"
-			(uuid "0c8e96b7-e88b-4a28-94dc-41d1318278f9")
+			(uuid "6b7e40c3-a4c0-466c-af53-f079980def05")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -5139,7 +5545,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c239e4a9-ad65-4584-9047-72fd87ca1147")
+		(uuid "f6551cf1-5087-4549-b7d0-c024cb6c0552")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -5149,8 +5555,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "69c30d6d-2ebb-441c-bacf-40bf1ce7a663")
-		(property "Reference" "#PWR612"
+		(uuid "704219ee-bf9b-4f33-95ef-e44b5c77e178")
+		(property "Reference" "#PWR611"
 			(at 165.10 113.03 0)
 			(effects
 				(font
@@ -5195,12 +5601,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b4f673ba-5c3c-4381-a1bb-0c91903a26a9")
+			(uuid "a0ae466d-aba0-4ebe-bb69-3dc4454d6c87")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR612")
+					(reference "#PWR611")
 					(unit 1)
 				)
 			)
@@ -5214,7 +5620,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b9943c2d-d530-45da-8a7f-3f81c3d68829")
+		(uuid "9e173d20-6ff5-4333-8e29-ee23c93d90ea")
 		(property "Reference" "C611"
 			(at 197.58 109.69 0)
 			(effects
@@ -5270,10 +5676,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ecf2bab4-e399-4caa-8ed4-c40729da00b8")
+			(uuid "dd5f5f00-27c3-45d2-bae7-f74186991377")
 		)
 		(pin "2"
-			(uuid "6635d6c1-3940-4324-aaaf-a245c0284dc6")
+			(uuid "f6d24307-11fa-48b2-ab45-6c9658262d59")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -5292,8 +5698,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "3e2e2f93-b436-4d63-bb1f-c5658d79c06b")
-		(property "Reference" "#PWR613"
+		(uuid "ea423eac-7d96-49b3-a716-ebfcd5fd43b8")
+		(property "Reference" "#PWR612"
 			(at 195.58 107.95 0)
 			(effects
 				(font
@@ -5338,12 +5744,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8e513aa4-5efc-41f0-a030-6a93643071d1")
+			(uuid "d1833a30-f2b3-4fae-baba-f7c43cc08937")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR613")
+					(reference "#PWR612")
 					(unit 1)
 				)
 			)
@@ -5357,8 +5763,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "0809302c-f8f8-46ad-b19e-2003b9c2d648")
-		(property "Reference" "#PWR614"
+		(uuid "8e6e8ddc-2e47-4737-8555-b239c175fe5e")
+		(property "Reference" "#PWR613"
 			(at 195.58 113.03 0)
 			(effects
 				(font
@@ -5403,12 +5809,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "0543ff4d-2e4e-4036-b2b7-04bd844f4f1f")
+			(uuid "c69d4f74-6e75-437b-8713-d7c50d6b727f")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR614")
+					(reference "#PWR613")
 					(unit 1)
 				)
 			)
@@ -5422,7 +5828,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b0535de6-2130-475b-a0c6-a967340e3400")
+		(uuid "b5a5d65e-7069-4314-8110-d31246716f6b")
 		(property "Reference" "C613"
 			(at 219.17 109.69 0)
 			(effects
@@ -5478,10 +5884,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4f4774c2-543f-4322-8f4e-b5c008000b4f")
+			(uuid "c0ad9ab2-dd0c-4b01-821e-a3b4991fce49")
 		)
 		(pin "2"
-			(uuid "5b1a6d4c-fa57-462e-ad61-9a7975ffc4a7")
+			(uuid "d6ae4dce-fe70-40e3-a19d-bb8cfbdcbcb1")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -5500,8 +5906,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "5dceab92-c860-4e14-b392-6a7a3842c8a8")
-		(property "Reference" "#PWR615"
+		(uuid "7cdab384-cdd9-4c64-9127-e1f97ca1f304")
+		(property "Reference" "#PWR614"
 			(at 217.17 107.95 0)
 			(effects
 				(font
@@ -5546,12 +5952,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "835ccf59-54e2-4c3b-9848-d8508d841404")
+			(uuid "4797d42d-5b5d-4e7d-a5b7-449722d1e287")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR615")
+					(reference "#PWR614")
 					(unit 1)
 				)
 			)
@@ -5565,8 +5971,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "53e96dc6-82ba-4594-8ee6-4388216b359c")
-		(property "Reference" "#PWR616"
+		(uuid "b450f17f-c81b-434f-8525-6efca4294729")
+		(property "Reference" "#PWR615"
 			(at 217.17 113.03 0)
 			(effects
 				(font
@@ -5611,7 +6017,137 @@
 			)
 		)
 		(pin "1"
-			(uuid "238da65e-3adb-4b75-b7dc-d1027b8cb28b")
+			(uuid "22dd0327-01f7-4830-bcad-84abe5040e64")
+		)
+		(instances
+			(project "christmas-star-2"
+				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
+					(reference "#PWR615")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 139.70 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "ece324e0-f471-4d0c-9184-f92f1b7cd41c")
+		(property "Reference" "#FLG001"
+			(at 139.70 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 139.70 56.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.70 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.70 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "Description" ""
+			(at 139.70 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(pin "1"
+			(uuid "63319a19-2b51-4dba-b9f6-8f1506ffbabc")
+		)
+		(instances
+			(project "christmas-star-2"
+				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
+					(reference "#FLG001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 139.70 59.69 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3dc735ec-ecdf-4c11-84bd-5a7114225e09")
+		(property "Reference" "#PWR616"
+			(at 139.70 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "Value" "VBUS"
+			(at 139.70 62.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.70 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.70 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(property "Description" ""
+			(at 139.70 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				hide
+			)
+		)
+		(pin "1"
+			(uuid "cfe99d9f-7510-4170-a569-08fdd929524a")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -5630,8 +6166,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "d1e629d6-da04-4913-a437-1701bf1c625a")
-		(property "Reference" "#FLG001"
+		(uuid "1cdb93dc-5158-4aa3-8b42-65cc019ef7fa")
+		(property "Reference" "#FLG002"
 			(at 74.93 59.69 0)
 			(effects
 				(font
@@ -5676,81 +6212,26 @@
 			)
 		)
 		(pin "1"
-			(uuid "7a0e8925-5e49-427a-b2ba-032ea325753b")
+			(uuid "32ada890-3208-4cfb-9b69-962ea293b226")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#FLG001")
+					(reference "#FLG002")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 74.93 59.69 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "51901346-30b6-4d69-8500-ab163705c886")
-		(property "Reference" "#PWR617"
-			(at 74.93 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				hide
+	(label "VBUS_USB"
+		(at 74.93 59.69 270)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "VBUS"
-			(at 74.93 62.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 74.93 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				hide
-			)
-		)
-		(property "Description" ""
-			(at 74.93 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				hide
-			)
-		)
-		(pin "1"
-			(uuid "b4625136-ad52-4f3c-b854-5e8a717e6eb3")
-		)
-		(instances
-			(project "christmas-star-2"
-				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR617")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "dd13d484-50cd-4e12-81ce-d71c2679a078")
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
@@ -5760,8 +6241,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "352cb7e4-8ce2-4448-8dad-541b96a56539")
-		(property "Reference" "#FLG002"
+		(uuid "9efc2a1e-f595-4149-9e4a-88a17dd0b46b")
+		(property "Reference" "#FLG003"
 			(at 240.03 69.85 0)
 			(effects
 				(font
@@ -5806,12 +6287,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "fb505597-df45-4976-a452-5600c088e6f0")
+			(uuid "070ab42c-5528-4a61-92c2-8f377a879fae")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#FLG002")
+					(reference "#FLG003")
 					(unit 1)
 				)
 			)
@@ -5825,8 +6306,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "d55384ef-e278-4968-9cfb-7b7d9ec78dc0")
-		(property "Reference" "#PWR618"
+		(uuid "76272d57-537b-4c51-b3fd-cecdf6d93928")
+		(property "Reference" "#PWR617"
 			(at 240.03 69.85 0)
 			(effects
 				(font
@@ -5871,12 +6352,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7337db1e-ae1d-4e9b-a297-9fb009a47bc1")
+			(uuid "26386622-9174-49be-83fc-62f6bb07fd17")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR618")
+					(reference "#PWR617")
 					(unit 1)
 				)
 			)
@@ -5890,8 +6371,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "e0c8b6fa-5672-47bb-af60-66b4b4f26125")
-		(property "Reference" "#FLG003"
+		(uuid "b6827c22-76d4-4ec6-b6b6-3a8ff12621d8")
+		(property "Reference" "#FLG004"
 			(at 240.03 134.62 0)
 			(effects
 				(font
@@ -5936,12 +6417,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "2ff4864e-9695-490a-a13a-c6fed2ebefd4")
+			(uuid "3200e1e9-e909-4d1a-9ab4-5570b485536e")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#FLG003")
+					(reference "#FLG004")
 					(unit 1)
 				)
 			)
@@ -5955,8 +6436,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "e0fe8761-a989-48bd-84d1-8b5d9bc7874a")
-		(property "Reference" "#PWR619"
+		(uuid "600956a8-7ae9-4e9a-b29b-aa3c827ba650")
+		(property "Reference" "#PWR618"
 			(at 240.03 134.62 0)
 			(effects
 				(font
@@ -6001,12 +6482,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8b0c3029-6bbd-4294-9489-880a60326670")
+			(uuid "fcbee6c4-08aa-4aa0-8329-9deef77edb6b")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR619")
+					(reference "#PWR618")
 					(unit 1)
 				)
 			)
@@ -6021,7 +6502,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "651b9082-ff76-42e4-96e3-f4acf19650f2")
+		(uuid "bf46ab6c-17cd-4aee-801c-31937017c57d")
 	)
 	(symbol
 		(lib_id "Regulator_Switching:TLV62568DBV")
@@ -6031,7 +6512,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "fe366df7-1717-4c82-9d48-dc8b732e3901")
+		(uuid "7c47bc5e-dccd-4eb7-a946-508cce80605a")
 		(property "Reference" "U601"
 			(at 299.72 86.71 0)
 			(effects
@@ -6085,19 +6566,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "632abab9-63a8-4792-89a4-d057974c4a56")
+			(uuid "10be4962-859d-4d14-94d2-1f76e2bed326")
 		)
 		(pin "2"
-			(uuid "be3a1184-7fcd-4ffa-8fd5-c1f6b98ae36b")
+			(uuid "34198d4b-fb9e-4967-a4ab-b0536506a22d")
 		)
 		(pin "3"
-			(uuid "41f5f563-600d-45f7-821f-4ecc3008465e")
+			(uuid "62b340db-1944-4c81-91ac-a981dcf6f516")
 		)
 		(pin "4"
-			(uuid "b5310af4-8c07-4f9d-9c6b-7a874cbf424a")
+			(uuid "022f467b-f1ff-49a9-ba03-c5c48e284faa")
 		)
 		(pin "5"
-			(uuid "cf4d6371-d19f-4d1a-89a1-562b44626b67")
+			(uuid "1f56ef6c-e875-46f7-a69d-0c0b1a352f70")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -6116,8 +6597,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "b43d9215-2f37-4d33-8896-022288c1629b")
-		(property "Reference" "#PWR620"
+		(uuid "36934385-3831-4d10-ab14-aa3097e357d3")
+		(property "Reference" "#PWR619"
 			(at 292.10 95.25 0)
 			(effects
 				(font
@@ -6162,12 +6643,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3968135a-f76b-4cbc-857b-e824519c0ccf")
+			(uuid "555fbc80-6737-4e64-9bf0-a41c7e7ed218")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR620")
+					(reference "#PWR619")
 					(unit 1)
 				)
 			)
@@ -6181,8 +6662,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "1b733511-f186-4ab6-90ce-b61d6610f162")
-		(property "Reference" "#PWR621"
+		(uuid "36f2ea0f-1d4c-45be-9ba1-01cca1dee00e")
+		(property "Reference" "#PWR620"
 			(at 292.10 92.71 0)
 			(effects
 				(font
@@ -6227,12 +6708,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "6411e8a8-2d0a-41bd-be8e-6461dd771692")
+			(uuid "997a9ae5-4abb-42c9-a4a3-b7c5f0cfe4f5")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR621")
+					(reference "#PWR620")
 					(unit 1)
 				)
 			)
@@ -6246,8 +6727,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "7000c8f6-fbf5-4a7f-a3af-5e1b864d7390")
-		(property "Reference" "#PWR622"
+		(uuid "ccbe9587-9a61-43a9-9580-639e36475327")
+		(property "Reference" "#PWR621"
 			(at 299.72 102.87 0)
 			(effects
 				(font
@@ -6292,12 +6773,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a2af5234-d872-4ade-b0c7-4f1556c76c19")
+			(uuid "4b22ee40-5ced-441c-b6ef-faf296804363")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR622")
+					(reference "#PWR621")
 					(unit 1)
 				)
 			)
@@ -6311,7 +6792,7 @@
 			)
 			(justify left)
 		)
-		(uuid "32b8d8d0-32c5-4561-bb3b-33d4de455aba")
+		(uuid "42b5c0a6-5606-49b2-9e8c-0653c090188f")
 	)
 	(label "FB_3V3"
 		(at 307.34 95.25 0)
@@ -6321,7 +6802,7 @@
 			)
 			(justify left)
 		)
-		(uuid "611729fd-8802-4091-b504-d35251dfa574")
+		(uuid "f5e990ef-4be4-4e68-b00a-82dad6732f93")
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -6331,7 +6812,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "8d392ea3-7ce9-4a92-ac3a-9580c9cc4d3d")
+		(uuid "689e1f8a-4f3f-4e19-87b7-8d0ebfebecc4")
 		(property "Reference" "C601"
 			(at 263.62 128.74 0)
 			(effects
@@ -6387,10 +6868,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "48666b6e-bcb0-495a-a57d-e22fbeba5702")
+			(uuid "09f042c7-8a3c-41bd-9b6d-5107a4e8a748")
 		)
 		(pin "2"
-			(uuid "3af104a1-4c0c-43cc-a72e-7611950e98af")
+			(uuid "10de2f64-14d6-401f-8c75-5320489933da")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -6409,8 +6890,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "8d92ce4f-c611-47b7-9a11-8be18108e8f5")
-		(property "Reference" "#PWR623"
+		(uuid "e878fae9-72fd-44a5-8557-d67c85d4c2cf")
+		(property "Reference" "#PWR622"
 			(at 261.62 127.00 0)
 			(effects
 				(font
@@ -6455,12 +6936,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "15f93109-ea39-4b3f-bd2b-1ac9c2c89eda")
+			(uuid "a40a81b7-6f34-4bbd-92de-8765da3a2a45")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR623")
+					(reference "#PWR622")
 					(unit 1)
 				)
 			)
@@ -6474,8 +6955,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "a9fa20e0-7bae-46d2-bb3b-692143f736dc")
-		(property "Reference" "#PWR624"
+		(uuid "01a05c7c-b65b-40de-880a-aaf38e4bf20e")
+		(property "Reference" "#PWR623"
 			(at 261.62 132.08 0)
 			(effects
 				(font
@@ -6520,12 +7001,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "43327e37-8693-4aec-9b6c-706d3ecffd60")
+			(uuid "08b519eb-ab92-4724-9067-b62ff6f47f93")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR624")
+					(reference "#PWR623")
 					(unit 1)
 				)
 			)
@@ -6539,7 +7020,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "18807b5c-33f2-4236-a212-7e1bd29bb371")
+		(uuid "9c272926-9ace-43cf-906d-471fe7691361")
 		(property "Reference" "C602"
 			(at 286.48 128.74 0)
 			(effects
@@ -6595,10 +7076,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b501cb6f-e49f-41b3-a237-ac0f884e9d27")
+			(uuid "2ee09463-5505-42d5-91d9-b9eb52298861")
 		)
 		(pin "2"
-			(uuid "a30bec81-c987-4f40-a057-21f8da7791eb")
+			(uuid "3c08f126-a4fa-47d2-822a-02fda269ac78")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -6617,8 +7098,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "3dfeefb4-f061-4290-9f8e-6cef509f0580")
-		(property "Reference" "#PWR625"
+		(uuid "1eb0a3c3-8370-4583-98b0-1d5f08adcae7")
+		(property "Reference" "#PWR624"
 			(at 284.48 127.00 0)
 			(effects
 				(font
@@ -6663,12 +7144,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a1300472-b85f-478a-a6a7-7d878d05accf")
+			(uuid "afd4092c-7d58-4346-8def-41f6a170f73a")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR625")
+					(reference "#PWR624")
 					(unit 1)
 				)
 			)
@@ -6682,8 +7163,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "00b59e0c-ee9c-48c1-9a0d-8fd7535407c1")
-		(property "Reference" "#PWR626"
+		(uuid "6c722617-8a2e-4a8a-b8d4-97311578b577")
+		(property "Reference" "#PWR625"
 			(at 284.48 132.08 0)
 			(effects
 				(font
@@ -6728,12 +7209,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "bb9d1273-23d2-4308-8695-0be218eafdc3")
+			(uuid "edd76106-a811-4095-bb3f-fc1a64f3d9a7")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR626")
+					(reference "#PWR625")
 					(unit 1)
 				)
 			)
@@ -6747,7 +7228,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9d7c5be1-d7f0-45de-9fec-f30db5e83540")
+		(uuid "0655d77b-0338-4a9a-b8c2-b135575d1ee8")
 		(property "Reference" "L601"
 			(at 342.36 84.29 0)
 			(effects
@@ -6803,10 +7284,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "1ec0d1fd-9e43-4b5c-9383-bc61234df6ae")
+			(uuid "97d96597-9d3e-4d3a-8a3e-3a9cd96f9ace")
 		)
 		(pin "2"
-			(uuid "704fe6b7-a074-4ba5-b812-c1e071a1532b")
+			(uuid "b195ec7f-1dde-4d8a-84a9-d1012f6c0a69")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -6825,7 +7306,7 @@
 			)
 			(justify left)
 		)
-		(uuid "4bc65a2e-97e2-4899-9a96-81caf742aff0")
+		(uuid "0aab1801-26ed-4e41-b4d1-c8426878556e")
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -6835,8 +7316,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "084d5bd0-8949-4dca-99ee-5d6bec9ba388")
-		(property "Reference" "#PWR627"
+		(uuid "b7bac251-e9ed-43b1-917c-54c71dc32eef")
+		(property "Reference" "#PWR626"
 			(at 340.36 87.63 0)
 			(effects
 				(font
@@ -6881,12 +7362,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3001abb4-c481-4e5e-8423-5ec9ab7b3739")
+			(uuid "4981e5b0-c684-4e90-9450-5f17b83ba903")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR627")
+					(reference "#PWR626")
 					(unit 1)
 				)
 			)
@@ -6900,7 +7381,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b2694df7-7cb9-4ed9-a816-ed269a252977")
+		(uuid "11c6f304-f69c-40e4-bc47-236f7f26941c")
 		(property "Reference" "R607"
 			(at 332.20 109.69 0)
 			(effects
@@ -6956,10 +7437,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "81da7d7a-af3f-438c-8883-fbc6d482b083")
+			(uuid "a0ce6c44-c570-4780-9f26-d2d406553b99")
 		)
 		(pin "2"
-			(uuid "4f2106ed-9669-4eb1-9314-ba79e1926cbd")
+			(uuid "da56e1bc-a4a8-4791-b7fd-f4eee0eab978")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -6978,8 +7459,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "b1fca5c7-599f-4115-a594-2493fb4b2835")
-		(property "Reference" "#PWR628"
+		(uuid "692eecfd-cf8f-424f-8f69-1a3c8c72ef5a")
+		(property "Reference" "#PWR627"
 			(at 330.20 107.95 0)
 			(effects
 				(font
@@ -7024,12 +7505,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "2ce7925f-05d8-468b-bc8d-21874989fcbb")
+			(uuid "8a0e2de9-6f13-4862-b9d9-0dfda5786d58")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR628")
+					(reference "#PWR627")
 					(unit 1)
 				)
 			)
@@ -7043,7 +7524,7 @@
 			)
 			(justify right)
 		)
-		(uuid "1947e0a4-4e93-4d66-807e-d57079fd2f43")
+		(uuid "ec61afd1-f898-4979-ba40-5681e511916e")
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -7053,7 +7534,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "13c4ad1e-b97a-4912-acd2-19c892de5632")
+		(uuid "07acff34-984e-4c67-a280-c18a7b9b1d10")
 		(property "Reference" "R608"
 			(at 332.20 133.82 0)
 			(effects
@@ -7109,10 +7590,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c82d80df-f4d2-40f2-9520-5b4f9241eac2")
+			(uuid "ba016987-f5ed-4963-9d61-116380a1e03c")
 		)
 		(pin "2"
-			(uuid "c5bccdba-8b49-413c-bfbd-a42fe524964d")
+			(uuid "1db6a0bf-6421-477c-b30f-5b06d8a959ae")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -7131,7 +7612,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e0158a95-f7e7-4782-b146-79106cab74b9")
+		(uuid "7c4ed226-e6fd-42bc-9f7a-c0921d81de52")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7141,8 +7622,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "8083da2b-e392-4964-9a5b-5479d63faaba")
-		(property "Reference" "#PWR629"
+		(uuid "62260a63-e763-48d4-ac98-dfa3ee05e818")
+		(property "Reference" "#PWR628"
 			(at 330.20 137.16 0)
 			(effects
 				(font
@@ -7187,12 +7668,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "4abf2152-3921-4297-83cd-6a1bd0022f46")
+			(uuid "04715ae9-2f35-4da8-b6ab-f5f3a28d81b1")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR629")
+					(reference "#PWR628")
 					(unit 1)
 				)
 			)
@@ -7206,7 +7687,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "85e9d74b-6465-4299-8aaf-f9c5256c60a7")
+		(uuid "f9a9fff9-806d-4ee6-b16d-89e9b63f7302")
 		(property "Reference" "C614"
 			(at 352.52 109.69 0)
 			(effects
@@ -7262,10 +7743,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "cb4a8026-419d-4545-a350-c36934ab3e90")
+			(uuid "5c3c8675-0f97-47ca-baa7-86117a4d6219")
 		)
 		(pin "2"
-			(uuid "133844d0-f196-4e22-a7f5-9eb2d8d194b6")
+			(uuid "ff9aba4b-b1b3-4449-9090-f43b9ba5afa3")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -7284,8 +7765,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "0340aa9b-70fa-4554-a72d-1b593c88df65")
-		(property "Reference" "#PWR630"
+		(uuid "9cee6845-da69-4a44-a0bb-efb2012ca5bd")
+		(property "Reference" "#PWR629"
 			(at 350.52 107.95 0)
 			(effects
 				(font
@@ -7330,12 +7811,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "0ecc263d-379b-4d1a-953f-22b728cf4822")
+			(uuid "72fd7833-ee48-40ec-b262-f71664924152")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR630")
+					(reference "#PWR629")
 					(unit 1)
 				)
 			)
@@ -7349,7 +7830,7 @@
 			)
 			(justify right)
 		)
-		(uuid "c4e093b4-b419-4e53-a3ae-3c656d4a52e3")
+		(uuid "08231c12-d71b-430f-b1d6-31017276fa2c")
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -7359,7 +7840,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "aead0161-d034-4974-b267-572b79561ccd")
+		(uuid "57dca60e-43e6-4572-b355-280417cec530")
 		(property "Reference" "C612"
 			(at 371.57 128.74 0)
 			(effects
@@ -7415,10 +7896,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "a0f59c75-be3e-49e1-a400-f65a8437f9e9")
+			(uuid "101bdee2-cfde-4e0d-81a8-2768af8475fd")
 		)
 		(pin "2"
-			(uuid "ec5fcc45-3fd0-4f3b-901d-e167d17c5c6f")
+			(uuid "ae354ef6-47b1-4237-9870-887ecd502ee9")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -7437,8 +7918,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "5d7d8001-1af5-4a93-8361-9b29e86dc9c1")
-		(property "Reference" "#PWR631"
+		(uuid "0fa0207d-eb05-40b9-96b8-a872930a2c59")
+		(property "Reference" "#PWR630"
 			(at 369.57 127.00 0)
 			(effects
 				(font
@@ -7483,12 +7964,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "484b97f3-bea3-4150-af17-67f559cb8a4a")
+			(uuid "60851b10-530b-42e4-b6a9-8ecdaf343206")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR631")
+					(reference "#PWR630")
 					(unit 1)
 				)
 			)
@@ -7502,8 +7983,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "7f2f504c-c36c-4f19-936b-d724f3838314")
-		(property "Reference" "#PWR632"
+		(uuid "5760d93d-58e8-442a-b27d-9e9649e2635d")
+		(property "Reference" "#PWR631"
 			(at 369.57 132.08 0)
 			(effects
 				(font
@@ -7548,12 +8029,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "155dff09-4d73-4d73-931b-045b38432132")
+			(uuid "7d2b550f-e57f-4ee5-9bbd-fd4f594aaea4")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR632")
+					(reference "#PWR631")
 					(unit 1)
 				)
 			)
@@ -7567,7 +8048,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "fd0a0eb3-f960-4d76-aaf1-213d6a42221c")
+		(uuid "30a65e07-d22e-46d4-84b3-4623043816fb")
 		(property "Reference" "C604"
 			(at 391.89 128.74 0)
 			(effects
@@ -7623,10 +8104,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6eed5e25-6be8-4dbf-bc4c-cdb3b91561b3")
+			(uuid "4da17af0-6e9b-45c1-bd24-2d68a6de7464")
 		)
 		(pin "2"
-			(uuid "f140adb1-88e2-49bc-91c6-4b5248aac617")
+			(uuid "e102a565-00f4-4e64-81e0-389b933c34ea")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -7645,8 +8126,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "6ec72d91-1c37-4c39-bafd-a646c8998c1b")
-		(property "Reference" "#PWR633"
+		(uuid "684a87c4-1bfb-4633-aeb9-14aaae7b616d")
+		(property "Reference" "#PWR632"
 			(at 389.89 127.00 0)
 			(effects
 				(font
@@ -7691,12 +8172,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "db40f8e5-9a79-4f5e-8447-caf8a882abd0")
+			(uuid "98a740c5-4844-4a55-a1b4-395445332e14")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR633")
+					(reference "#PWR632")
 					(unit 1)
 				)
 			)
@@ -7710,8 +8191,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "e34e8fc1-b94f-4307-918f-3a42d12b0cda")
-		(property "Reference" "#PWR634"
+		(uuid "ce36f335-153c-4f1d-95d2-a1c9f89beb6a")
+		(property "Reference" "#PWR633"
 			(at 389.89 132.08 0)
 			(effects
 				(font
@@ -7756,12 +8237,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "0e3e1cd2-f168-4798-b493-7abab5a36cd2")
+			(uuid "dfa4f55c-f6bb-4f4a-9ddf-63c126f7e9ef")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR634")
+					(reference "#PWR633")
 					(unit 1)
 				)
 			)
@@ -7775,8 +8256,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "e4e1d3fd-e4f4-4137-a4d0-46971f793646")
-		(property "Reference" "#FLG004"
+		(uuid "a3320d32-f01c-47af-be35-eb6058e47b44")
+		(property "Reference" "#FLG005"
 			(at 394.97 69.85 0)
 			(effects
 				(font
@@ -7821,12 +8302,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "32a41f1e-6fa5-4ee8-935d-d25f8099a1cc")
+			(uuid "2b173194-1ad9-42ee-a308-3777139d8f5b")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#FLG004")
+					(reference "#FLG005")
 					(unit 1)
 				)
 			)
@@ -7840,8 +8321,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "abb3ec97-c66b-4135-a5c9-5e9508fccc47")
-		(property "Reference" "#PWR635"
+		(uuid "d15af4b0-2ea5-47e5-a07c-47453f693b4c")
+		(property "Reference" "#PWR634"
 			(at 394.97 69.85 0)
 			(effects
 				(font
@@ -7886,12 +8367,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "1770df1a-e1cf-4e80-9ac7-80fbff9b1faf")
+			(uuid "7aed1fa0-ef61-4e7a-ae64-ba6e6ebbe8f8")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR635")
+					(reference "#PWR634")
 					(unit 1)
 				)
 			)
@@ -7906,7 +8387,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "7d2a02ff-fe3a-49d5-95f7-beb3f21e8abf")
+		(uuid "39add638-5202-4943-92a3-299bddba1a5c")
 	)
 	(symbol
 		(lib_id "Transistor_FET:AO3401A")
@@ -7916,7 +8397,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "31745694-761c-4c9c-9488-da0b3ce073f3")
+		(uuid "1b4a2734-4ccd-4a2c-bb38-792420e1c2b1")
 		(property "Reference" "Q602"
 			(at 100.33 217.52 0)
 			(effects
@@ -7970,13 +8451,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "f207e8c5-6b06-4a72-8c2b-b35cfbbe476f")
+			(uuid "724c7314-2348-45a2-89e2-3f940e583d76")
 		)
 		(pin "2"
-			(uuid "2eef3555-4a39-490d-831d-8f3a09d7c6e6")
+			(uuid "376517c8-1f8e-45ac-ae41-f31a5e8d4319")
 		)
 		(pin "3"
-			(uuid "cf88113e-df49-4016-975f-0214cf4d9477")
+			(uuid "ff4fb61f-52c9-4678-8946-89716d2f2473")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -7995,8 +8476,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "2b6ac067-9e6a-4dd1-b2f0-fd3483e8ae49")
-		(property "Reference" "#PWR636"
+		(uuid "e5aa3d94-4f1e-4fad-a980-21224c9c59bc")
+		(property "Reference" "#PWR635"
 			(at 102.87 233.68 0)
 			(effects
 				(font
@@ -8041,12 +8522,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "0cd7ccea-273a-4ed0-bfda-64a8201fdb93")
+			(uuid "95d5f9aa-8a35-41aa-acca-922f500d5bf1")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR636")
+					(reference "#PWR635")
 					(unit 1)
 				)
 			)
@@ -8060,8 +8541,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "8c1ff61c-4780-4a5b-aa6e-f8c7b8f11ac7")
-		(property "Reference" "#PWR637"
+		(uuid "c59a94a5-0406-46c9-871f-28750419b948")
+		(property "Reference" "#PWR636"
 			(at 102.87 223.52 0)
 			(effects
 				(font
@@ -8106,12 +8587,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e1c6c972-c6da-4e5f-9660-16155c3aa91f")
+			(uuid "66eda71d-eabf-4f10-a2f4-e6e1bae7b594")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR637")
+					(reference "#PWR636")
 					(unit 1)
 				)
 			)
@@ -8125,7 +8606,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ebfffcc7-783b-4ead-b053-b6529868a3e3")
+		(uuid "3ce74d55-6808-4271-ad10-adf1d18dfbdd")
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -8135,7 +8616,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "24e363d0-2575-48c1-818e-6973006526e2")
+		(uuid "ad5fe527-951b-44cd-b578-21f56657f23a")
 		(property "Reference" "R604"
 			(at 61.69 217.64 0)
 			(effects
@@ -8191,10 +8672,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c2c6c82-29c2-4ced-bf56-cc2967242933")
+			(uuid "eb2d6ee5-c53e-490a-8a30-20eaf282f0d3")
 		)
 		(pin "2"
-			(uuid "b15a08b9-352e-41aa-8152-f2e0dd117ebc")
+			(uuid "06d994b6-d441-45ee-9360-8a6c8a6acb3a")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -8213,8 +8694,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "dc22210e-3d83-4a1c-b256-e0ffbec8d9c3")
-		(property "Reference" "#PWR638"
+		(uuid "f15ee830-199a-4cde-936f-67074be5c46a")
+		(property "Reference" "#PWR637"
 			(at 59.69 215.90 0)
 			(effects
 				(font
@@ -8259,12 +8740,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d24f3f1d-aaf2-4f3c-80ca-95113acab97b")
+			(uuid "76564bde-9ed1-4e3a-9b62-63041f49fdf2")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR638")
+					(reference "#PWR637")
 					(unit 1)
 				)
 			)
@@ -8278,7 +8759,7 @@
 			)
 			(justify right)
 		)
-		(uuid "18b66802-f7b7-462d-9f48-dbcc5977d5c8")
+		(uuid "ebbdb6a5-4f2e-4f52-87a4-39b8327b28f7")
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -8288,7 +8769,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1bda51e5-cfbf-42c9-88d7-791faf5f75bb")
+		(uuid "2e9a462f-367d-4f9e-b54d-386e40202cb0")
 		(property "Reference" "C605"
 			(at 32.48 217.64 0)
 			(effects
@@ -8344,10 +8825,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "62c9bd67-3de3-42bf-8543-a91df53cc62a")
+			(uuid "70b1b5a4-9f98-42a1-8258-9e413c2dc550")
 		)
 		(pin "2"
-			(uuid "28e8f29b-2c3b-42c1-b7b2-6eb47699640a")
+			(uuid "1ca74b0c-7816-4490-8c15-443f3da98be3")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -8366,8 +8847,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "82341aab-94aa-4e29-b689-59155bad2e63")
-		(property "Reference" "#PWR639"
+		(uuid "421d3517-86a5-4374-8fde-647ac9aa8a52")
+		(property "Reference" "#PWR638"
 			(at 30.48 215.90 0)
 			(effects
 				(font
@@ -8412,12 +8893,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "543aa2f5-fdf2-4321-b232-8d005762a9ed")
+			(uuid "aa67d8e3-aa7d-43ab-9560-8a22190060f5")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR639")
+					(reference "#PWR638")
 					(unit 1)
 				)
 			)
@@ -8431,7 +8912,7 @@
 			)
 			(justify right)
 		)
-		(uuid "96298083-112b-45aa-9f3d-9046ac320cfb")
+		(uuid "31319dc6-abea-47bd-930d-2d4f4f54c98c")
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -8441,7 +8922,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "51c40e85-3e26-4ffd-b212-81ce89904324")
+		(uuid "24b5df00-f971-40a4-b17e-3a0d9e2c8f7e")
 		(property "Reference" "R605"
 			(at 61.69 246.85 0)
 			(effects
@@ -8497,10 +8978,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7086cd34-9db7-4887-93ab-87aa5a757509")
+			(uuid "08b74420-cda5-470d-aaff-3d760ef5941e")
 		)
 		(pin "2"
-			(uuid "356a8235-fc1f-4843-9b7f-f72eba606ff3")
+			(uuid "0f4a70ff-3b79-4aea-be0f-7f241d6e0005")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -8519,7 +9000,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e87c9b3d-7bd6-4eb0-9e54-b3ba1317137c")
+		(uuid "ba352617-653b-445e-af1b-a461a6bdc8cc")
 	)
 	(label "LED_SW"
 		(at 59.69 250.19 270)
@@ -8529,7 +9010,7 @@
 			)
 			(justify right)
 		)
-		(uuid "799db446-7bf8-4888-a4fa-1c4f3b8cedfd")
+		(uuid "b2235959-40b3-4ac4-a55d-ec149c72512a")
 	)
 	(symbol
 		(lib_id "Transistor_FET:AO3400A")
@@ -8539,7 +9020,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3b67d1cf-cd36-4cca-80ca-b643d987f863")
+		(uuid "3e334cbb-f38d-43f2-96a5-de75367400dd")
 		(property "Reference" "Q603"
 			(at 100.33 256.89 0)
 			(effects
@@ -8593,13 +9074,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "7cb17457-7e99-418e-82f8-37b9efbe7842")
+			(uuid "b91027c2-127f-40bf-a4ea-46a9e8fc0173")
 		)
 		(pin "2"
-			(uuid "b3cf8d7e-d0f9-401a-bb4e-8d721a2c6fce")
+			(uuid "10e6ac61-dfa8-447a-b0ba-8cc0413e62f8")
 		)
 		(pin "3"
-			(uuid "b2a1e16f-13ca-4fd3-bbe3-b24b16d3202b")
+			(uuid "0f65452e-1686-446a-98df-61f34f67f455")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -8618,7 +9099,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e4c590e8-bb89-4a61-a619-a190ed8d54ec")
+		(uuid "b1436a2e-6b82-496a-b5ef-34dee94a8f44")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8628,8 +9109,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "643d1318-0c77-4ca0-a556-e644d40e0dff")
-		(property "Reference" "#PWR640"
+		(uuid "5b23b536-4147-4b58-8886-97b30d5b3bbd")
+		(property "Reference" "#PWR639"
 			(at 102.87 273.05 0)
 			(effects
 				(font
@@ -8674,12 +9155,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "c481a5d2-3164-4e6d-9e8a-380324ceb8ac")
+			(uuid "7e35f548-f7c1-4293-b973-5d7f92c6a12e")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR640")
+					(reference "#PWR639")
 					(unit 1)
 				)
 			)
@@ -8694,7 +9175,7 @@
 			)
 			(justify right)
 		)
-		(uuid "33993933-48f6-4707-ac2c-80e159c7e532")
+		(uuid "67a5c1fb-1110-421a-9759-5a0762bb5690")
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -8704,7 +9185,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "70e51889-bd3e-47cf-99bf-385b48574453")
+		(uuid "a1ff003a-4ec4-49b3-ba51-c103a23a43de")
 		(property "Reference" "R606"
 			(at 61.69 277.33 0)
 			(effects
@@ -8760,10 +9241,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "21f01447-30c5-4761-97fc-b857410e6111")
+			(uuid "12dfa752-3800-4184-9773-d291c512ed24")
 		)
 		(pin "2"
-			(uuid "80a7ce30-cc18-4bc6-817a-d38a1a078017")
+			(uuid "1b1e4529-1ce8-46c6-96e8-cdce1f86e200")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -8783,7 +9264,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3d6ec992-cfb5-4017-816b-ab01112d6bcc")
+		(uuid "d22c4c5f-9ec1-4acd-b906-2b573be821a9")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8793,8 +9274,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "871b1af3-6df2-4dd8-ace1-198c7708b08c")
-		(property "Reference" "#PWR641"
+		(uuid "5260f1dc-a1b6-424f-96a1-8a3defe8d061")
+		(property "Reference" "#PWR640"
 			(at 59.69 280.67 0)
 			(effects
 				(font
@@ -8839,12 +9320,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "5a35168b-8176-429e-8cbd-84ee9b358b23")
+			(uuid "2a067f59-76ab-4a77-8b52-bd7cff050c95")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR641")
+					(reference "#PWR640")
 					(unit 1)
 				)
 			)
@@ -8858,7 +9339,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "d27263fc-db3f-4ade-8634-52e885b1ed42")
+		(uuid "f3a4e5dc-94e3-4014-b0bc-19a66b0abf74")
 		(property "Reference" "C606"
 			(at 136.62 244.31 0)
 			(effects
@@ -8914,10 +9395,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "3a61a0e2-b8ae-49a8-892e-d2c42f221d46")
+			(uuid "c432bcba-e8a4-4f46-ae65-2690029147c4")
 		)
 		(pin "2"
-			(uuid "7339e206-5193-4cd8-a94d-5fce2d6d2436")
+			(uuid "7231a8a5-023a-4b4a-807f-2d936e13675a")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -8936,8 +9417,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "cd5b5f0e-4de5-4f16-aafe-26b96494920f")
-		(property "Reference" "#PWR642"
+		(uuid "860ee816-38d9-463a-be86-00094c35afad")
+		(property "Reference" "#PWR641"
 			(at 134.62 242.57 0)
 			(effects
 				(font
@@ -8982,12 +9463,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7f5b0d37-174d-4ef7-89e7-fbfb7a57901b")
+			(uuid "20285ba2-12fa-4b74-aef1-8a2252de8c21")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR642")
+					(reference "#PWR641")
 					(unit 1)
 				)
 			)
@@ -9001,8 +9482,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "ab9c0984-3f56-4aa0-879a-e8b840256309")
-		(property "Reference" "#PWR643"
+		(uuid "467dfd9e-4644-49d9-87d9-c9f15c071b85")
+		(property "Reference" "#PWR642"
 			(at 134.62 247.65 0)
 			(effects
 				(font
@@ -9047,12 +9528,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "15fb82c4-fa4f-4985-86f1-263fbea23251")
+			(uuid "a41ad50f-f441-4ce5-8301-0095a013aee6")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR643")
+					(reference "#PWR642")
 					(unit 1)
 				)
 			)
@@ -9066,8 +9547,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "abb8cdde-379b-4d49-ba16-38391aee0f65")
-		(property "Reference" "#FLG005"
+		(uuid "20734081-f6c6-41d7-b09f-42c894bc1461")
+		(property "Reference" "#FLG006"
 			(at 149.86 224.79 0)
 			(effects
 				(font
@@ -9112,12 +9593,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "383871b2-8753-459c-99b9-e76ceda8c896")
+			(uuid "4fb7099e-ec71-4960-9771-1df9e836e0fa")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#FLG005")
+					(reference "#FLG006")
 					(unit 1)
 				)
 			)
@@ -9131,8 +9612,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "62806727-d152-47bc-9daf-25c7e4818fd2")
-		(property "Reference" "#PWR644"
+		(uuid "3b84b407-7cd6-4417-8e25-5d496610b685")
+		(property "Reference" "#PWR643"
 			(at 149.86 224.79 0)
 			(effects
 				(font
@@ -9177,12 +9658,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "58725c07-602a-4340-97c9-8b52ca310117")
+			(uuid "1060b38a-6e4f-4970-bc5f-b693848328be")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR644")
+					(reference "#PWR643")
 					(unit 1)
 				)
 			)
@@ -9197,7 +9678,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "aa98e5f2-82e5-472e-aefd-5144f2cc2392")
+		(uuid "b57efbf7-bd4c-45b7-a9fe-ae27e5fd3238")
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
@@ -9207,7 +9688,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "82859a25-4bbb-4681-b618-45c9c56d2ff8")
+		(uuid "014bac11-7075-41ff-bd27-20711cad7aa7")
 		(property "Reference" "TP601"
 			(at 206.47 218.91 0)
 			(effects
@@ -9254,7 +9735,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e09176a9-909f-41fd-a8ee-a4e75c612897")
+			(uuid "ec378f35-dd03-4aae-bb8a-bec1695b98f1")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -9273,8 +9754,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "c2f981b3-78e5-4544-99d5-01739e9ae6d3")
-		(property "Reference" "#PWR645"
+		(uuid "7d265a91-2c69-4b30-9c31-fe3f6375e155")
+		(property "Reference" "#PWR644"
 			(at 204.47 219.71 0)
 			(effects
 				(font
@@ -9319,12 +9800,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8ea7dab4-e961-4154-8ecb-9326507d05cd")
+			(uuid "2ee48477-c226-4c23-ab6c-6a727a1399e7")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR645")
+					(reference "#PWR644")
 					(unit 1)
 				)
 			)
@@ -9338,7 +9819,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "dd209595-493e-41b5-afae-20cb67b2e56a")
+		(uuid "aad167e3-9175-4738-9506-8611d6a1eb9f")
 		(property "Reference" "TP602"
 			(at 229.33 218.91 0)
 			(effects
@@ -9385,7 +9866,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "88ae0813-628a-4df4-9bd9-3c0a2de272d9")
+			(uuid "f9f03f44-3a32-4d05-a33a-06769b87f94e")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -9404,8 +9885,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "b481bd55-2939-4bce-9be5-e1dcc2e05f7f")
-		(property "Reference" "#PWR646"
+		(uuid "a16289f1-453a-4b61-97f9-c2dc64b8e53c")
+		(property "Reference" "#PWR645"
 			(at 227.33 219.71 0)
 			(effects
 				(font
@@ -9450,12 +9931,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d58d3727-f1f2-42c7-8a30-16fd496fbaa2")
+			(uuid "ef2acf61-93b6-48fb-85f9-f96988e8e2c3")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR646")
+					(reference "#PWR645")
 					(unit 1)
 				)
 			)
@@ -9469,7 +9950,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "cf75cfa7-caa9-469b-b3fe-fb534ccca129")
+		(uuid "a7ed11bb-5092-4597-8557-d3909160fed0")
 		(property "Reference" "TP603"
 			(at 250.92 218.91 0)
 			(effects
@@ -9516,7 +9997,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4a98f929-272c-4a66-8be7-8affde4d6c28")
+			(uuid "dea9bd04-2e09-4672-81ab-939e0a9645f3")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -9535,8 +10016,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "3a0db5b1-a4e2-4b9b-9b90-8ef1d1b6030f")
-		(property "Reference" "#PWR647"
+		(uuid "c9f2eeb2-f0b6-4eac-a1bb-d5c2d86d90f3")
+		(property "Reference" "#PWR646"
 			(at 248.92 219.71 0)
 			(effects
 				(font
@@ -9581,12 +10062,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "f92adc86-f7be-4c15-9a35-ecd673ee7013")
+			(uuid "d01dfc2c-3085-4b58-a29c-cca222c944a0")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR647")
+					(reference "#PWR646")
 					(unit 1)
 				)
 			)
@@ -9600,7 +10081,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "0506b894-88fd-4060-9e23-beaf74a1a6e4")
+		(uuid "b7c3965b-386a-4acb-9903-3a1bf5d015d6")
 		(property "Reference" "TP604"
 			(at 272.51 218.91 0)
 			(effects
@@ -9647,7 +10128,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ef4ce58d-076b-4d4c-8b05-8e116ac74497")
+			(uuid "6cad7bec-ba12-41f4-8616-b57f5f58ce81")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -9666,8 +10147,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "5b101c11-279c-45ab-a43d-b4c624703e14")
-		(property "Reference" "#PWR648"
+		(uuid "f64b7d4e-6084-48c3-899b-8ec4d75feebf")
+		(property "Reference" "#PWR647"
 			(at 270.51 219.71 0)
 			(effects
 				(font
@@ -9712,12 +10193,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "5c64a085-3577-400c-ad43-8ae81c4e81b6")
+			(uuid "61ce9b5c-4b2d-49ac-aaa7-00e26d80059c")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR648")
+					(reference "#PWR647")
 					(unit 1)
 				)
 			)
@@ -9731,7 +10212,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "7cc5c4ae-a85d-42ca-a42a-5560184077a3")
+		(uuid "17318ea6-eda5-4b24-9334-9fbb28418321")
 		(property "Reference" "TP605"
 			(at 295.37 218.91 0)
 			(effects
@@ -9778,7 +10259,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "85b22c5d-ad92-4796-b763-595902fbbb14")
+			(uuid "050847af-6ced-4123-9cbf-03dc91e7af5d")
 		)
 		(instances
 			(project "christmas-star-2"
@@ -9797,8 +10278,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "22a3f4a0-e3de-4698-999a-a3e33a864397")
-		(property "Reference" "#PWR649"
+		(uuid "a437a1bd-0728-4823-ba57-1d80946229f5")
+		(property "Reference" "#PWR648"
 			(at 293.37 219.71 0)
 			(effects
 				(font
@@ -9843,12 +10324,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "4b9fe90d-0ea6-455e-a1ec-8749d52ebdf3")
+			(uuid "56f3315e-03fa-4ff9-b939-a81f8d0db1eb")
 		)
 		(instances
 			(project "christmas-star-2"
 				(path "/20401669-c65d-4574-b1eb-2e0ab0c0175a/c5aaeece-9087-45c7-a5f7-4d467aa323f7"
-					(reference "#PWR649")
+					(reference "#PWR648")
 					(unit 1)
 				)
 			)

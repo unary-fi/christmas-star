@@ -1,4 +1,4 @@
-"""Hardware 2.0 power sheet: USB-C in, protection, 3.3 V buck, switched LED supply."""
+"""Hardware 2.0 power sheet: mains-supply wires and USB-C in, protection, 3.3 V buck, switched LED supply."""
 import sys
 from pathlib import Path
 
@@ -19,27 +19,32 @@ C0805 = "Capacitor_SMD:C_0805_2012Metric"
 s = Sheet("christmas-star-2", f"/{ROOT_UUID}/{SHEET_UUID}", "Power")
 
 # ---- USB-C input ---------------------------------------------------------------
-s.text("USB-C INPUT\n5 V, up to 3 A from a USB-C charger (5.1k on CC1/CC2 = sink).\n"
-       "D+/D- go to the ESP32-C6 USB serial/JTAG (console, flashing).\nVertical socket (6.5 mm high): the star has no free edge for a side-entry one.", 25, 30)
+s.text("USB-C (DEVELOPMENT)\nConsole and flashing over the ESP32-C6 USB serial/JTAG; can also power\n"
+       "the star (5.1k on CC1/CC2 = sink). D601 stops the mains supply feeding the PC.\nVertical socket (6.5 mm high): the star has no free edge for a side-entry one.", 25, 30)
 s.part("Connector:USB_C_Receptacle_USB2.0_16P", "J601", "USB-C", 45, 95,
        {"A1": "GND", "A12": "GND", "B1": "GND", "B12": "GND", "S1": "GND",
-        "A4": "VBUS", "A9": "VBUS", "B4": "VBUS", "B9": "VBUS",
+        "A4": "VBUS_USB", "A9": "VBUS_USB", "B4": "VBUS_USB", "B9": "VBUS_USB",
         "A5": "CC1", "B5": "CC2", "A6": "USB_DP", "B6": "USB_DP", "A7": "USB_DN", "B7": "USB_DN",
         "A8": "NC", "B8": "NC"},
        footprint="christmas-star-2:USB_C_Receptacle_ShouHan_TYPE-C-16PLT-H6.5_Vertical", lcsc="C3151748")
 s.part("Device:R_Small", "R601", "5.1k 1%", 90, 80, {"1": "CC1", "2": "GND"}, R0402, "C25905")
 s.part("Device:R_Small", "R602", "5.1k 1%", 112, 80, {"1": "CC2", "2": "GND"}, R0402, "C25905")
 s.part("Power_Protection:USBLC6-2SC6", "U602", "USBLC6-2SC6", 100, 125,
-       {"1": "USB_DP", "6": "USB_DP", "3": "USB_DN", "4": "USB_DN", "5": "VBUS", "2": "GND"},
-       "Package_TO_SOT_SMD:SOT-23-6", "C7519")
-s.text("Alternative 5 V input for wiring, hand-soldered (DNP)\n(do not use together with USB-C)", 25, 150)
-s.part("Connector:Conn_01x02_Pin", "J602", "5V IN", 40, 165, {"1": "VBUS", "2": "GND"},
-       "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical", dnp=True)
+       {"1": "USB_DP", "6": "USB_DP", "3": "USB_DN", "4": "USB_DN", "5": "VBUS_USB", "2": "GND"},
+       "Package_TO_SOT_SMD:SOT-23-6", "C7519", stubs={"5": (-7.62, -2.54)})
+s.part("Device:D_Schottky", "D601", "SS34", 125, 100, {"2": "VBUS_USB", "1": "VBUS"},
+       "Diode_SMD:D_SMA", "C8678")
+s.text("MAINS SUPPLY (5 V, normal use)\nWires soldered into J602; the star hangs from them, so each wire\n"
+       "first goes through its strain-relief holes (0.5 mm2 wire). H601: hole for a hanging string.", 25, 150)
+s.part("Connector:Conn_01x02_Pin", "J602", "5V IN", 40, 172, {"1": "VBUS", "2": "GND"},
+       "Connector_Wire:SolderWire-0.5sqmm_1x02_P4.8mm_D0.9mm_OD2.3mm_Relief2x", in_bom=False,
+       stubs={"1": (5.08, -5.08), "2": (5.08, 5.08)})
+s.part("Mechanical:MountingHole", "H601", "Hanging hole", 90, 172, {}, "MountingHole:MountingHole_2.2mm_M2", in_bom=False)
 
 # ---- protection ---------------------------------------------------------------
 s.text("PROTECTION\nPolyfuse, then a P-MOSFET instead of v1's SS38 diode:\n"
        "~0.05 ohm instead of ~0.4 V drop, so the 3.3 V rail no longer sags\n"
-       "with the LED current. Reverse polarity on J602: the FET stays off.", 140, 30)
+       "with the LED current. Reverse polarity on J602: the FET stays off.\n3 A polyfuse after both inputs.", 140, 30)
 s.part("Device:Polyfuse_Small", "F601", "3A hold 6V", 150, 85, {"1": "VBUS", "2": "VIN_F"},
        "Fuse:Fuse_1812_4532Metric", "C262035")
 s.part("Transistor_FET:AO3401A", "Q601", "AO3401A", 178, 85, {"3": "VIN_F", "2": "+5V", "1": "Q601_G"},
@@ -47,7 +52,8 @@ s.part("Transistor_FET:AO3401A", "Q601", "AO3401A", 178, 85, {"3": "VIN_F", "2":
 s.part("Device:R_Small", "R603", "10k", 165, 110, {"1": "Q601_G", "2": "GND"}, R0402, "C25744")
 s.part("Device:C_Small", "C611", "10uF 25V X5R", 195, 110, {"1": "+5V", "2": "GND"}, C0805, "C15850")
 s.part("Device:C_Small", "C613", "47uF 10V X5R", 217, 110, {"1": "+5V", "2": "GND"}, "Capacitor_SMD:C_1206_3216Metric", "C96123")
-s.flag("VBUS", 75, 60)
+s.flag("VBUS", 140, 60)
+s.flag("VBUS_USB", 75, 60)
 s.flag("+5V", 240, 70)
 s.flag("GND", 240, 135)
 

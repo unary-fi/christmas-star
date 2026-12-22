@@ -178,15 +178,21 @@ class Sheet:
             return {"Value": (x + off[0], y + off[1], None), "Reference": (x, y, None)}
         pins = [(p[2], p[3]) for p in pins_of(sym)]
         xs, ys = [p[0] for p in pins], [p[1] for p in pins]
-        if pins and max(xs) == min(xs):
+        upright = all(int(float(p[4])) % 180 == 90 for p in pins_of(sym))
+        if pins and max(xs) == min(xs) and upright:
             # A small two-pin part drawn upright: texts to its right.
             return {"Reference": (x + 2.0, y - 0.8, "left"), "Value": (x + 2.0, y + 0.8, "left")}
+        if not pins:
+            # No pins (a mounting hole): texts to its right.
+            return {"Reference": (x + 3.0, y - 0.8, "left"), "Value": (x + 3.0, y + 0.8, "left")}
         top, bottom = y - max(ys), y - min(ys)
         # Beyond the pins and the power symbols on them.
         return {"Reference": (x, top - 6.0, None), "Value": (x, bottom + 7.0, None)}
 
     # A part; nets: {pin number or name: net}. Net "NC" = no-connect marker.
-    def part(self, lib_id, ref, value, x, y, nets, footprint="", lcsc="", fields=None, in_bom=True, dnp=False):
+    def part(self, lib_id, ref, value, x, y, nets, footprint="", lcsc="", fields=None, in_bom=True, dnp=False,
+             stubs=None):
+        # stubs: {pin: (dx, dy)} = a wire from the pin end, first across then up/down, net at its end.
         f = dict(fields or {})
         if lcsc:
             f["JLCPCB Part #"] = lcsc  # the field the JLCPCB fabrication toolkit reads
@@ -207,11 +213,24 @@ class Sheet:
                 done.add(spot)
                 if net == "NC" and et == "no_connect":
                     continue  # already "not connected" by its type
+                if stubs and key in stubs:
+                    dx, dy = stubs[key]
+                    mx, my = ex + dx, ey + dy
+                    if dx:
+                        self.wire(ex, ey, mx, ey)
+                    if dy:
+                        self.wire(mx, ey, mx, my)
+                    ex, ey = mx, my
+                    ang = 270 if dy < 0 else 90 if dy > 0 else (180 if dx > 0 else 0)
                 self.attach(net, ex, ey, ang)
         missing = [p for p in pins if p[0] not in nets and p[1] not in nets]
         if missing:
             raise KeyError(f"{ref}: pins not assigned: {sorted({p[0] + '/' + p[1] for p in missing})}")
         return sym
+
+    def wire(self, x1, y1, x2, y2):
+        self.items.append(["wire", ["pts", ["xy", f"{x1:.2f}", f"{y1:.2f}"], ["xy", f"{x2:.2f}", f"{y2:.2f}"]],
+                           ["stroke", ["width", "0"], ["type", "default"]], ["uuid", q(uid())]])
 
     def attach(self, net, x, y, pin_angle):
         # Direction from the body towards the pin end, in sheet coordinates.
