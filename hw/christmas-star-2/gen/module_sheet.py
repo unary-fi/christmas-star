@@ -28,10 +28,25 @@ s.part("christmas-star-2:ESP32-C6-WROOM-1", "U701", "ESP32-C6-WROOM-1-N8", 120, 
         "4": "MEM_HOLD", "5": "MEM_WP", "6": "MEM_CLK", "7": "MEM_DI",
         "8": "NC", "9": "NC", "10": "IO8_STRAP", "11": "MEM_CS", "12": "LED_DATA",
         "13": "USB_DN", "14": "USB_DP", "15": "BOOT", "16": "LED_PWR_EN",
-        "17": "NC", "18": "NC", "19": "NC", "20": "I2C_SDA", "21": "I2C_SCL", "22": "NC",
+        "17": "NC", "18": "NC", "19": "RTC_INT", "20": "I2C_SDA", "21": "I2C_SCL", "22": "NC",
         "23": "NC", "24": "UART_RX", "25": "UART_TX", "26": "IMU_INT1", "27": "MEM_DO"},
        footprint="christmas-star-2:ESP32-C6-WROOM-1")
-s.text("Spare: IO0, IO1, IO15, IO19, IO20, IO21\n(microphone, light sensor ...)", 140, 150, 1.27)
+s.text("Spare: IO0, IO1, IO15, IO19, IO20\n(microphone, light sensor ...)", 140, 150, 1.27)
+
+# ---- calendar chip (real-time clock) ----------------------------------------------------
+s.text("CALENDAR (RTC)\nRV-3028-C7, I2C 0x52, ~45 nA from the CR1220:\n"
+       "keeps time unplugged and in storage.\nINT to IO21; EVI unused (GND); CLKOUT off.\n"
+       "NEVER enable its trickle charger:\nprimary lithium cell (default: off).", 140, 160, 1.27)
+s.part("Timer_RTC:RV-3028-C7", "U705", "RV-3028-C7", 165, 210,
+       {"1": "NC", "2": "RTC_INT", "3": "I2C_SCL", "4": "I2C_SDA", "5": "GND", "6": "VBAT",
+        "7": "+3V3", "8": "GND"},
+       "Package_SON:MicroCrystal_C7_SON-8_1.5x3.2mm_P0.9mm")
+s.part("Device:R_Small", "R712", "10k", 145, 195, {"1": "+3V3", "2": "RTC_INT"}, R0402, "C25744")
+s.part("Device:C_Small", "C709", "100nF 16V X7R", 190, 195, {"1": "+3V3", "2": "GND"}, C0402, "C328914")
+s.part("Device:C_Small", "C710", "100nF 16V X7R", 190, 215, {"1": "VBAT", "2": "GND"}, C0402, "C328914")
+s.part("Device:Battery_Cell", "BT701", "CR1220", 145, 222, {"1": "VBAT", "2": "GND"},
+       "Battery:BatteryHolder_Keystone_3000_1x12mm")
+s.flag("VBAT", 128, 215)  # the cell powers the RTC backup
 s.part("Device:C_Small", "C701", "22uF 6.3V X5R", 60, 60, {"1": "+3V3", "2": "GND"},
        "Capacitor_SMD:C_0805_2012Metric", "C7467039")
 s.part("Device:C_Small", "C702", "100nF 16V X7R", 80, 60, {"1": "+3V3", "2": "GND"}, C0402, "C328914")
@@ -72,6 +87,15 @@ s.part("Device:C_Small", "C705", "100nF 16V X7R", 290, 150, {"1": "+3V3", "2": "
 s.part("Device:C_Small", "C706", "100nF 16V X7R", 310, 150, {"1": "+3V3", "2": "GND"}, C0402, "C328914")
 s.part("Device:R_Small", "R707", "10k", 205, 165, {"1": "+3V3", "2": "I2C_SCL"}, R0402, "C25744")
 s.part("Device:R_Small", "R708", "10k", 205, 185, {"1": "+3V3", "2": "I2C_SDA"}, R0402, "C25744")
+
+# ---- temperature and humidity ------------------------------------------------------------
+s.text("TEMPERATURE + HUMIDITY\nSHT40 on I2C (0x44). Place it at the edge of a star point,\n"
+       "away from the LEDs and the regulator, with a slot in the board\n"
+       "around it so their heat does not reach it.", 330, 125, 1.27)
+s.part("Sensor_Humidity:SHT4x", "U706", "SHT40-AD1B", 355, 165,
+       {"1": "I2C_SDA", "2": "I2C_SCL", "3": "+3V3", "4": "GND"},
+       "Sensor_Humidity:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad")
+s.part("Device:C_Small", "C711", "100nF 16V X7R", 385, 160, {"1": "+3V3", "2": "GND"}, C0402, "C328914")
 
 # ---- LED data: 3.3 V -> 5 V --------------------------------------------------------------
 s.text("LED DATA 3.3 V -> 5 V (the LEDs are 5 V only)\nSN74LVC1T45 as on v1; B side on the switched +5V_LED.\n"
