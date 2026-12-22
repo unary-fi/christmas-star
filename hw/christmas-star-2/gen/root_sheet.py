@@ -8,7 +8,7 @@ from kisch import parse, dump, q, unq, find
 
 PROJ = Path(sys.argv[1])          # hw/christmas-star-2
 NEW = json.loads(sys.argv[2])     # [[uuid, name, file], ...]
-KEEP = {"chain_a_leds_1-66.kicad_sch", "chain_b_leds_1-66.kicad_sch"}
+KEEP = {"chain_a_leds_1-132.kicad_sch", "chain_b_leds_1-132.kicad_sch"}
 
 root_file = PROJ / "christmas-star-2.kicad_sch"
 text = root_file.read_text(encoding="utf-8")

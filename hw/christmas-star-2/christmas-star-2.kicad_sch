@@ -17,7 +17,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "032e30a6-a2fc-4ecb-a49e-1b09e3f0651d")
-		(property "Sheetname" "CHAIN B LEDS 1-66"
+		(property "Sheetname" "CHAIN B LEDS 1-132 (back)"
 			(at 83.82 24.6884 0)
 			(effects
 				(font
@@ -26,7 +26,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "chain_b_leds_1-66.kicad_sch"
+		(property "Sheetfile" "chain_b_leds_1-132.kicad_sch"
 			(at 83.82 51.3846 0)
 			(effects
 				(font
@@ -55,7 +55,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "7dd62e80-a9d7-4c09-8011-5d6d3bde951a")
-		(property "Sheetname" "CHAIN A LEDS 1-66"
+		(property "Sheetname" "CHAIN A LEDS 1-132 (front)"
 			(at 25.4 24.6884 0)
 			(effects
 				(font
@@ -64,7 +64,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "chain_a_leds_1-66.kicad_sch"
+		(property "Sheetfile" "chain_a_leds_1-132.kicad_sch"
 			(at 25.4 51.3846 0)
 			(effects
 				(font

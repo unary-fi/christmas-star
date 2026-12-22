@@ -9,7 +9,7 @@ OUT = Path(sys.argv[1])
 ROOT_UUID, SHEET_UUID = sys.argv[2], sys.argv[3]
 PROJ = OUT.parent
 
-kisch.GLOBAL.update({"USB_DP", "USB_DN", "LED_PWR_EN", "CHAIN-A"})
+kisch.GLOBAL.update({"USB_DP", "USB_DN", "LED_PWR_EN", "CHAIN-A", "V5_SENSE", "VUSB_SENSE"})
 
 R0402 = "Resistor_SMD:R_0402_1005Metric"
 C0402 = "Capacitor_SMD:C_0402_1005Metric"
@@ -26,12 +26,12 @@ s.text("ESP32-C6-WROOM-1 (8 MB flash, PCB antenna)\n"
 s.part("christmas-star-2:ESP32-C6-WROOM-1", "U701", "ESP32-C6-WROOM-1-N8", 120, 110,
        {"1": "GND", "28": "GND", "29": "GND", "2": "+3V3", "3": "EN",
         "4": "MEM_HOLD", "5": "MEM_WP", "6": "MEM_CLK", "7": "MEM_DI",
-        "8": "NC", "9": "NC", "10": "IO8_STRAP", "11": "MEM_CS", "12": "LED_DATA",
+        "8": "V5_SENSE", "9": "VUSB_SENSE", "10": "IO8_STRAP", "11": "MEM_CS", "12": "LED_DATA",
         "13": "USB_DN", "14": "USB_DP", "15": "BOOT", "16": "LED_PWR_EN",
         "17": "NC", "18": "NC", "19": "RTC_INT", "20": "I2C_SDA", "21": "I2C_SCL", "22": "NC",
         "23": "NC", "24": "UART_RX", "25": "UART_TX", "26": "IMU_INT1", "27": "MEM_DO"},
        footprint="christmas-star-2:ESP32-C6-WROOM-1", lcsc="C5366877")
-s.text("Spare: IO0, IO1, IO15, IO19, IO20\n(microphone, light sensor ...)", 140, 150, 1.27)
+s.text("IO0/IO1 (ADC): supply sensing (power sheet).\nSpare: IO15, IO19, IO20 (microphone, light sensor ...)", 140, 150, 1.27)
 
 # ---- calendar chip (real-time clock) ----------------------------------------------------
 s.text("CALENDAR (RTC)\nRV-3028-C7, I2C 0x52, ~45 nA from the CR1220:\n"

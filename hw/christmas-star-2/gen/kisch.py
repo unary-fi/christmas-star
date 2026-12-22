@@ -143,17 +143,18 @@ class Sheet:
         return self.libs[lib_id]
 
     def _instance(self, lib_id, ref, value, x, y, footprint="", fields=None, rot=0, hide_ref=False,
-                  power=False, in_bom=True, dnp=False):
+                  power=False, in_bom=True, dnp=False, sym_uuid=None, hide_value=False):
         sym = self._need(lib_id)
         props = [("Reference", ref), ("Value", value), ("Footprint", footprint),
                  ("Datasheet", ""), ("Description", "")]
         props += list((fields or {}).items())
         s = ["symbol", ["lib_id", q(lib_id)], ["at", f"{x:.2f}", f"{y:.2f}", str(rot)],
              ["unit", "1"], ["exclude_from_sim", "no"], ["in_bom", "no" if power or not in_bom else "yes"],
-             ["on_board", "no" if power else "yes"], ["dnp", "yes" if dnp else "no"], ["uuid", q(uid())]]
+             ["on_board", "no" if power else "yes"], ["dnp", "yes" if dnp else "no"], ["uuid", q(sym_uuid or uid())]]
         place = self._text_places(sym, x, y, rot, power)
         for i, (k, v) in enumerate(props):
-            hide = k not in ("Reference", "Value") or (power and k == "Reference") or (hide_ref and k == "Reference")
+            hide = (k not in ("Reference", "Value") or (power and k == "Reference") or (hide_ref and k == "Reference")
+                    or (hide_value and k == "Value"))
             eff = ["effects", ["font", ["size", "1.27", "1.27"]]]
             px, py, just = place.get(k, (x, y, None))
             if just:
@@ -191,13 +192,15 @@ class Sheet:
 
     # A part; nets: {pin number or name: net}. Net "NC" = no-connect marker.
     def part(self, lib_id, ref, value, x, y, nets, footprint="", lcsc="", fields=None, in_bom=True, dnp=False,
-             stubs=None):
+             stubs=None, sym_uuid=None, hide_value=False):
+        # sym_uuid: keep an existing symbol's UUID (its link to the PCB footprint).
         # stubs: {pin: (dx, dy)} = a wire from the pin end, first across then up/down, net at its end.
         f = dict(fields or {})
         if lcsc:
             f["JLCPCB Part #"] = lcsc  # the field the JLCPCB fabrication toolkit reads
         x, y = round(x / GRID) * GRID, round(y / GRID) * GRID
-        sym = self._instance(lib_id, ref, value, x, y, footprint, f, in_bom=in_bom, dnp=dnp)
+        sym = self._instance(lib_id, ref, value, x, y, footprint, f, in_bom=in_bom, dnp=dnp,
+                             sym_uuid=sym_uuid, hide_value=hide_value)
         done = set()
         pins = pins_of(sym)
         names = {p[0] for p in pins}
