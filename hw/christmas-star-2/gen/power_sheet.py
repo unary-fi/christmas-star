@@ -20,13 +20,13 @@ s = Sheet("christmas-star-2", f"/{ROOT_UUID}/{SHEET_UUID}", "Power")
 
 # ---- USB-C input ---------------------------------------------------------------
 s.text("USB-C INPUT\n5 V, up to 3 A from a USB-C charger (5.1k on CC1/CC2 = sink).\n"
-       "D+/D- go to the ESP32-C6 USB serial/JTAG (console, flashing).", 25, 30)
+       "D+/D- go to the ESP32-C6 USB serial/JTAG (console, flashing).\nVertical socket (6.5 mm high): the star has no free edge for a side-entry one.", 25, 30)
 s.part("Connector:USB_C_Receptacle_USB2.0_16P", "J601", "USB-C", 45, 95,
        {"A1": "GND", "A12": "GND", "B1": "GND", "B12": "GND", "S1": "GND",
         "A4": "VBUS", "A9": "VBUS", "B4": "VBUS", "B9": "VBUS",
         "A5": "CC1", "B5": "CC2", "A6": "USB_DP", "B6": "USB_DP", "A7": "USB_DN", "B7": "USB_DN",
         "A8": "NC", "B8": "NC"},
-       footprint="Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12", lcsc="C165948")
+       footprint="christmas-star-2:USB_C_Receptacle_ShouHan_TYPE-C-16PLT-H6.5_Vertical", lcsc="C3151748")
 s.part("Device:R_Small", "R601", "5.1k 1%", 90, 80, {"1": "CC1", "2": "GND"}, R0402, "C25905")
 s.part("Device:R_Small", "R602", "5.1k 1%", 112, 80, {"1": "CC2", "2": "GND"}, R0402, "C25905")
 s.part("Power_Protection:USBLC6-2SC6", "U602", "USBLC6-2SC6", 100, 125,
